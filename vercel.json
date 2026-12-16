@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    {
+      "source": "/:verificationCode([a-z0-9]{7}-[a-z0-9]{5})",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(sw.js|config.js|index.html)",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+    }
+  ]
+}
