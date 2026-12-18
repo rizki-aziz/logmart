@@ -5,7 +5,7 @@
 // - API Supabase: tidak di-cache.
 // Naikkan CACHE_VERSION setiap kali file aplikasi diperbarui.
 
-const CACHE_VERSION = 'pos-app-1-0-1';
+const CACHE_VERSION = 'pos-app-1-0-2';
 const CACHE_NAME = `${CACHE_VERSION}-static`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 
